@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T13:06:30.335Z",
+  "generatedAt": "2026-12-03T17:18:03.701Z",
   "coverage": "Recent SEC reporting issuers with Forms 8-K, 10-K, 10-Q, 6-K, or 20-F found in complete SEC daily indexes. Current tickers and exchanges are attached where the SEC association file has a match; unmatched issuers remain identified by the daily-index company name and CIK. This excludes issuers that do not file with the SEC and non-SEC filing systems.",
-  "scanWindowStart": "2026-11-25",
-  "scanWindowEnd": "2026-12-02",
+  "scanWindowStart": "2026-11-26",
+  "scanWindowEnd": "2026-12-03",
   "lastSuccessfulScan": {
-    "completedAt": "2026-12-02T13:06:30.335Z",
+    "completedAt": "2026-12-03T17:18:03.701Z",
     "readableIndexDays": 4,
     "unavailableIndexDays": []
   },
@@ -13,10 +13,6 @@
   "indexCoverage": {
     "timeZone": "America/New_York",
     "checkedDays": [
-      {
-        "date": "2026-11-25",
-        "status": "readable"
-      },
       {
         "date": "2026-11-26",
         "status": "expected-skip",
@@ -46,6 +42,10 @@
       },
       {
         "date": "2026-12-02",
+        "status": "readable"
+      },
+      {
+        "date": "2026-12-03",
         "status": "expected-skip",
         "reason": "current ET date; daily index is published after the filing day closes"
       }
@@ -53,20 +53,31 @@
   },
   "filingUniverse": {
     "source": "SEC EDGAR daily master indexes, joined to the SEC company ticker and exchange association file by CIK where available",
-    "eligibleFilingsInLookback": 1274,
-    "eligibleIssuersInLookback": 1034,
-    "issuersMatchedToTickerExchangeFile": 932,
-    "unmatchedIssuersInLookback": 102,
+    "eligibleFilingsInLookback": 1232,
+    "eligibleIssuersInLookback": 1004,
+    "issuersMatchedToTickerExchangeFile": 914,
+    "unmatchedIssuersInLookback": 90,
     "unmatchedFilers": [
       {
-        "cik": "0001772918",
-        "company": "ADAMS STREET CREDIT SOLUTIONS FUND",
+        "cik": "0001622996",
+        "company": "ACRO BIOMEDICAL CO., LTD.",
+        "filingCount": 1,
+        "forms": [
+          "10-Q"
+        ],
+        "filingDates": [
+          "2026-12-02"
+        ]
+      },
+      {
+        "cik": "0001011006",
+        "company": "ALTABA INC.",
         "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -103,6 +114,17 @@
         ]
       },
       {
+        "cik": "0001578329",
+        "company": "APEX 11 INC.",
+        "filingCount": 1,
+        "forms": [
+          "10-Q"
+        ],
+        "filingDates": [
+          "2026-12-02"
+        ]
+      },
+      {
         "cik": "0002000597",
         "company": "Apollo Asset Backed Credit Co LLC",
         "filingCount": 1,
@@ -122,17 +144,6 @@
         ],
         "filingDates": [
           "2026-11-30"
-        ]
-      },
-      {
-        "cik": "0001971381",
-        "company": "Apollo Infrastructure Co LLC",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
         ]
       },
       {
@@ -180,17 +191,6 @@
         ]
       },
       {
-        "cik": "0001899017",
-        "company": "Bain Capital Private Credit",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
         "cik": "0001768946",
         "company": "Biophytis SA",
         "filingCount": 1,
@@ -213,69 +213,14 @@
         ]
       },
       {
-        "cik": "0001902649",
-        "company": "BlackRock Private Credit Fund",
+        "cik": "0001910992",
+        "company": "Blockfusion USA, Inc.",
         "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0002050229",
-        "company": "Blackstone Infrastructure Strategies (TE) L.P.",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0001953940",
-        "company": "Blackstone Private Equity Strategies Fund (TE) L.P.",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0002136643",
-        "company": "BMO 2026-5C16 Mortgage Trust",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0002063009",
-        "company": "BMO 2026-C15 Mortgage Trust",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0002034161",
-        "company": "Boumarang Inc.",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -323,39 +268,6 @@
         ]
       },
       {
-        "cik": "0002144472",
-        "company": "Carlyle Credit Solutions",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0001999550",
-        "company": "Carvana Auto Receivables Trust 2026-P4",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0001692951",
-        "company": "Cottonwood Communities, Inc.",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
         "cik": "0002096330",
         "company": "CVC-PE Global Private Equity Fund, LP",
         "filingCount": 1,
@@ -375,28 +287,6 @@
         ],
         "filingDates": [
           "2026-12-01"
-        ]
-      },
-      {
-        "cik": "0002115923",
-        "company": "Deep Sea Minerals Corp.",
-        "filingCount": 1,
-        "forms": [
-          "6-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0000027673",
-        "company": "DEERE JOHN CAPITAL CORP",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
         ]
       },
       {
@@ -515,12 +405,11 @@
       {
         "cik": "0001331754",
         "company": "Federal Home Loan Bank of Indianapolis",
-        "filingCount": 2,
+        "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25",
           "2026-12-01"
         ]
       },
@@ -545,17 +434,6 @@
         "filingDates": [
           "2026-11-27",
           "2026-12-01"
-        ]
-      },
-      {
-        "cik": "0001316944",
-        "company": "Federal Home Loan Bank of San Francisco",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
         ]
       },
       {
@@ -590,17 +468,6 @@
         ],
         "filingDates": [
           "2026-11-30"
-        ]
-      },
-      {
-        "cik": "0002163490",
-        "company": "Ford Credit Auto Lease Trust 2026-C",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
         ]
       },
       {
@@ -648,26 +515,14 @@
         ]
       },
       {
-        "cik": "0001901606",
-        "company": "Golub Capital Direct Lending Unlevered Corp",
-        "filingCount": 2,
-        "forms": [
-          "10-K",
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
         "cik": "0002082559",
         "company": "Golub Capital Private Income Fund I",
         "filingCount": 1,
         "forms": [
-          "8-K"
+          "10-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -675,54 +530,21 @@
         "company": "Golub Capital Private Income Fund S",
         "filingCount": 1,
         "forms": [
-          "8-K"
+          "10-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
-        "cik": "0001661306",
-        "company": "Hancock Park Corporate Income, Inc.",
+        "cik": "0001563922",
+        "company": "Greenbacker Renewable Energy Co LLC",
         "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0001989817",
-        "company": "HPS Corporate Capital Solutions Fund",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0001838126",
-        "company": "HPS Corporate Lending Fund",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
-        "cik": "0002089975",
-        "company": "HPS Real Assets Lending Co LP",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -759,14 +581,14 @@
         ]
       },
       {
-        "cik": "0001959961",
-        "company": "IPC Alternative Real Estate Income Trust, Inc.",
+        "cik": "0002059924",
+        "company": "ISQ Open Infrastructure Co LLC",
         "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -814,6 +636,17 @@
         ]
       },
       {
+        "cik": "0001960262",
+        "company": "LUDWIG ENTERPRISES, INC.",
+        "filingCount": 1,
+        "forms": [
+          "8-K"
+        ],
+        "filingDates": [
+          "2026-12-02"
+        ]
+      },
+      {
         "cik": "0002062936",
         "company": "Macquarie Energy Transition Infrastructure Fund, L.P.",
         "filingCount": 1,
@@ -847,14 +680,14 @@
         ]
       },
       {
-        "cik": "0000944130",
-        "company": "MINISTRY PARTNERS INVESTMENT COMPANY, LLC",
+        "cik": "0000932782",
+        "company": "MEXICAN PETROLEUM",
         "filingCount": 1,
         "forms": [
-          "8-K"
+          "6-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -880,6 +713,17 @@
         ]
       },
       {
+        "cik": "0001802450",
+        "company": "MSP Recovery, Inc.",
+        "filingCount": 1,
+        "forms": [
+          "8-K"
+        ],
+        "filingDates": [
+          "2026-12-02"
+        ]
+      },
+      {
         "cik": "0002033695",
         "company": "New Mountain Net Lease Trust",
         "filingCount": 1,
@@ -902,17 +746,6 @@
         ]
       },
       {
-        "cik": "0000073020",
-        "company": "NORTHWEST NATURAL GAS CO",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-25"
-        ]
-      },
-      {
         "cik": "0001911066",
         "company": "Nuveen Churchill Private Capital Income Fund",
         "filingCount": 2,
@@ -921,6 +754,17 @@
         ],
         "filingDates": [
           "2026-11-30"
+        ]
+      },
+      {
+        "cik": "0000788816",
+        "company": "OGLETHORPE POWER CORP",
+        "filingCount": 1,
+        "forms": [
+          "8-K"
+        ],
+        "filingDates": [
+          "2026-12-02"
         ]
       },
       {
@@ -946,14 +790,14 @@
         ]
       },
       {
-        "cik": "0001905824",
-        "company": "PIMCO Capital Solutions BDC Corp.",
+        "cik": "0000319654",
+        "company": "PERMIAN BASIN ROYALTY TRUST",
         "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -968,14 +812,14 @@
         ]
       },
       {
-        "cik": "0001521945",
-        "company": "Prospect Floating Rate & Alternative Income Fund, Inc.",
+        "cik": "0002045370",
+        "company": "Remora Capital Corp",
         "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
         ]
       },
       {
@@ -1045,6 +889,17 @@
         ]
       },
       {
+        "cik": "0000092416",
+        "company": "SOUTHWEST GAS CORP",
+        "filingCount": 1,
+        "forms": [
+          "8-K"
+        ],
+        "filingDates": [
+          "2026-12-02"
+        ]
+      },
+      {
         "cik": "0000003146",
         "company": "SPIRE ALABAMA INC",
         "filingCount": 1,
@@ -1089,6 +944,17 @@
         ]
       },
       {
+        "cik": "0001394108",
+        "company": "SUIC Worldwide Holdings Ltd.",
+        "filingCount": 1,
+        "forms": [
+          "10-Q"
+        ],
+        "filingDates": [
+          "2026-12-02"
+        ]
+      },
+      {
         "cik": "0001310383",
         "company": "Summit Healthcare REIT, Inc",
         "filingCount": 1,
@@ -1111,36 +977,37 @@
         ]
       },
       {
-        "cik": "0001885849",
-        "company": "Tofla Megaline Inc.",
+        "cik": "0000096271",
+        "company": "TAMPA ELECTRIC CO",
         "filingCount": 1,
         "forms": [
-          "10-K"
+          "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-12-02"
+        ]
+      },
+      {
+        "cik": "0000946155",
+        "company": "TIAA REAL ESTATE ACCOUNT",
+        "filingCount": 1,
+        "forms": [
+          "8-K"
+        ],
+        "filingDates": [
+          "2026-12-02"
         ]
       },
       {
         "cik": "0001913724",
         "company": "TPG Twin Brook Capital Income Fund",
-        "filingCount": 1,
-        "forms": [
-          "8-K"
-        ],
-        "filingDates": [
-          "2026-11-27"
-        ]
-      },
-      {
-        "cik": "0001289237",
-        "company": "U. S. Premium Beef, LLC",
         "filingCount": 2,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25"
+          "2026-11-27",
+          "2026-12-02"
         ]
       },
       {
@@ -1157,12 +1024,11 @@
       {
         "cik": "0001919369",
         "company": "VISTA CREDIT STRATEGIC LENDING CORP.",
-        "filingCount": 2,
+        "filingCount": 1,
         "forms": [
           "8-K"
         ],
         "filingDates": [
-          "2026-11-25",
           "2026-12-01"
         ]
       },
@@ -1191,10 +1057,10 @@
     ],
     "unmatchedFilersOmittedFromList": 0,
     "filingsSelectedForScreen": 250,
-    "filingsDeferredByPerScanCap": 1024,
+    "filingsDeferredByPerScanCap": 982,
     "deferredPolicy": "Deferred filings remain eligible on subsequent scans while they remain inside the configured lookback. A volume backlog larger than the lookback window can age out and is visible in these counts.",
     "perScanFilingCap": 250,
-    "unmatchedFilingsSelectedForScreen": 15
+    "unmatchedFilingsSelectedForScreen": 21
   },
   "sources": [
     "https://www.sec.gov/Archives/edgar/daily-index/",
@@ -1202,6 +1068,1625 @@
     "https://www.sec.gov/files/company_tickers_exchange.json"
   ],
   "leads": [
+    {
+      "cik": "0001144879",
+      "company": "Applied Digital Corp.",
+      "mappedCompany": "Applied Digital Corp.",
+      "ticker": "APLD",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "8-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001144879-26-000069",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1144879/0001144879-26-000069.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "New AI operating-disclosure wording versus prior same-form filing (3 distinct phrases)",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 6,
+      "currentAiMentions": 3,
+      "evidence": [
+        {
+          "term": "artificial intelligence",
+          "text": "orp 35 / 41 06 OVERVIEW – Symbol CHRN ChronoScale ownership Applied Digital currently owns the significant majority of ChronoScale Corp – Symbol CHRN. ChronoScale is a compute platform purpose-built to support demanding artificial intelligence workloads. Focused on large-scale deployments, the platform is designed to deliver dedicated compute environments op",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": []
+        },
+        {
+          "term": "AI data centers",
+          "text": "TABLE OF CONTENTS 01 — Company Overview 02 — Market & Structural Advantages 03 — Financial Overview 04 — Macquarie Transaction 05 — Campus Overviews 06 — ChronoScale & Blockchain 07 — Appendix 3 / 41 We build and lease AI data centers Applied Digital develops and owns purpose-built AI data centers and leases them to the world’s largest hyperscalers under lon",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": []
+        },
+        {
+          "term": "AI data centers",
+          "text": "l Advantages 03 — Financial Overview 04 — Macquarie Transaction 05 — Campus Overviews 06 — ChronoScale & Blockchain 07 — Appendix 3 / 41 We build and lease AI data centers Applied Digital develops and owns purpose-built AI data centers and leases them to the world’s largest hyperscalers under long-term contracts for AI training, inference and cloud workloads",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": []
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2026-06-01",
+        "periodEnd": "2026-08-31",
+        "durationDays": 92,
+        "unit": "USD",
+        "taxonomy": "us-gaap",
+        "grossMarginPct": null,
+        "operatingMarginPct": -23.740366501113204,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 262755000,
+            "taxonomy": "us-gaap",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "periodStart": "2026-06-01",
+            "periodEnd": "2026-08-31",
+            "filed": "2026-10-07",
+            "form": "10-Q",
+            "accession": "0001144879-26-000059",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+          },
+          "grossProfit": null,
+          "operatingIncome": {
+            "metric": "operatingIncome",
+            "value": -62379000,
+            "taxonomy": "us-gaap",
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2026-06-01",
+            "periodEnd": "2026-08-31",
+            "filed": "2026-10-07",
+            "form": "10-Q",
+            "accession": "0001144879-26-000059",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+          },
+          "netIncome": {
+            "metric": "netIncome",
+            "value": -184055000,
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2026-06-01",
+            "periodEnd": "2026-08-31",
+            "filed": "2026-10-07",
+            "form": "10-Q",
+            "accession": "0001144879-26-000059",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 2949909000,
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2026-08-31",
+            "filed": "2026-10-07",
+            "form": "10-Q",
+            "accession": "0001144879-26-000059",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+          },
+          "currentDebt": null,
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2025-06-01",
+          "periodEnd": "2025-08-31",
+          "durationDays": 92,
+          "unit": "USD",
+          "taxonomy": "us-gaap",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 80934000,
+              "taxonomy": "us-gaap",
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "unit": "USD",
+              "periodStart": "2025-06-01",
+              "periodEnd": "2025-08-31",
+              "filed": "2026-10-07",
+              "form": "10-Q",
+              "accession": "0001144879-26-000059",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+            },
+            "grossProfit": null,
+            "operatingIncome": {
+              "metric": "operatingIncome",
+              "value": -9762000,
+              "taxonomy": "us-gaap",
+              "tag": "OperatingIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2025-06-01",
+              "periodEnd": "2025-08-31",
+              "filed": "2026-10-07",
+              "form": "10-Q",
+              "accession": "0001144879-26-000059",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+            },
+            "netIncome": {
+              "metric": "netIncome",
+              "value": -16926000,
+              "taxonomy": "us-gaap",
+              "tag": "NetIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2025-06-01",
+              "periodEnd": "2025-08-31",
+              "filed": "2026-10-07",
+              "form": "10-Q",
+              "accession": "0001144879-26-000059",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/0001144879-26-000059.txt"
+            },
+            "cash": {
+              "metric": "cash",
+              "value": 73911000,
+              "taxonomy": "us-gaap",
+              "tag": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2025-08-31",
+              "filed": "2025-10-09",
+              "form": "10-Q",
+              "accession": "0001144879-25-000069",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000069/0001144879-25-000069.txt"
+            },
+            "currentDebt": null,
+            "longTermDebt": null
+          },
+          "grossMarginPct": null,
+          "operatingMarginPct": -12.061679887315591,
+          "metrics": {
+            "revenue": {
+              "current": 262755000,
+              "priorYear": 80934000,
+              "change": 181821000,
+              "percentChange": 224.65342130624953,
+              "unit": "USD"
+            },
+            "operatingIncome": {
+              "current": -62379000,
+              "priorYear": -9762000,
+              "change": -52617000,
+              "percentChange": -538.9981561155502,
+              "unit": "USD"
+            },
+            "netIncome": {
+              "current": -184055000,
+              "priorYear": -16926000,
+              "change": -167129000,
+              "percentChange": -987.409901926031,
+              "unit": "USD"
+            },
+            "cash": {
+              "current": 2949909000,
+              "priorYear": 73911000,
+              "change": 2875998000,
+              "percentChange": 3891.163696878679,
+              "unit": "USD"
+            },
+            "operatingMarginPct": {
+              "current": -23.740366501113204,
+              "priorYear": -12.061679887315591,
+              "changePercentagePoints": -11.678686613797613,
+              "unit": "percentage points"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
+    {
+      "cik": "0002060016",
+      "company": "Agencia Comercial Spirits Ltd.",
+      "mappedCompany": "Agencia Comercial Spirits Ltd.",
+      "ticker": "AGCC",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "6-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001213900-26-124306",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2060016/0001213900-26-124306.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "AI operating disclosure first detected versus prior same-form filing",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 0,
+      "currentAiMentions": 9,
+      "evidence": [
+        {
+          "term": "AI computing",
+          "text": "Center Business and Commitment to Compliance On November 27, 2026, Agencia Comercial Spirits Ltd (the &ldquo;Company&rdquo;) issued a press release (the &ldquo;Press Release&rdquo;) in which it provided an update on its AI computing and data center business and reaffirmed its commitment to compliance with the applicable laws and regulations governing its bus",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "6-K",
+          "reviewCues": [
+            "asset, capacity, or deployment wording"
+          ]
+        },
+        {
+          "term": "AI computing",
+          "text": "as entered into a number of agreements for that purpose, as disclosed in its reports filed with or furnished to the U.S. Securities and Exchange Commission (the &ldquo;SEC&rdquo;). The Company expects to begin providing AI computing services once the computing capacity it has contracted from its provider is in place, subject to and in accordance with applica",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "6-K",
+          "reviewCues": [
+            "asset, capacity, or deployment wording",
+            "forward-looking wording"
+          ]
+        },
+        {
+          "term": "AI computing",
+          "text": "s and regulations permit. The Company also clarified that it is not a seller or reseller of semiconductor chips or hardware. Its data center business is a services business comprising data center colocation services and AI computing services, and no AI semiconductors, hardware or servers are, or are planned to be, sold, delivered or transferred to any custom",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "6-K",
+          "reviewCues": [
+            "customer or contract wording",
+            "asset, capacity, or deployment wording",
+            "forward-looking wording"
+          ]
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "durationDays": 365,
+        "unit": "USD",
+        "taxonomy": "us-gaap",
+        "grossMarginPct": 30.432208035283555,
+        "operatingMarginPct": 12.63304081835874,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 6206178,
+            "taxonomy": "us-gaap",
+            "tag": "Revenues",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-04-30",
+            "form": "20-F",
+            "accession": "0001213900-26-050040",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+          },
+          "grossProfit": {
+            "metric": "grossProfit",
+            "value": 1888677,
+            "taxonomy": "us-gaap",
+            "tag": "GrossProfit",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-04-30",
+            "form": "20-F",
+            "accession": "0001213900-26-050040",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+          },
+          "operatingIncome": {
+            "metric": "operatingIncome",
+            "value": 784029,
+            "taxonomy": "us-gaap",
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-04-30",
+            "form": "20-F",
+            "accession": "0001213900-26-050040",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+          },
+          "netIncome": {
+            "metric": "netIncome",
+            "value": 609382,
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-04-30",
+            "form": "20-F",
+            "accession": "0001213900-26-050040",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 15824906,
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-04-30",
+            "form": "20-F",
+            "accession": "0001213900-26-050040",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+          },
+          "currentDebt": {
+            "metric": "currentDebt",
+            "value": 18498,
+            "taxonomy": "us-gaap",
+            "tag": "LongTermDebtCurrent",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-04-30",
+            "form": "20-F",
+            "accession": "0001213900-26-050040",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+          },
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2024-01-01",
+          "periodEnd": "2024-12-31",
+          "durationDays": 366,
+          "unit": "USD",
+          "taxonomy": "us-gaap",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 2537743,
+              "taxonomy": "us-gaap",
+              "tag": "Revenues",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            },
+            "grossProfit": {
+              "metric": "grossProfit",
+              "value": 1265303,
+              "taxonomy": "us-gaap",
+              "tag": "GrossProfit",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            },
+            "operatingIncome": {
+              "metric": "operatingIncome",
+              "value": 1014584,
+              "taxonomy": "us-gaap",
+              "tag": "OperatingIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            },
+            "netIncome": {
+              "metric": "netIncome",
+              "value": 779278,
+              "taxonomy": "us-gaap",
+              "tag": "NetIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            },
+            "cash": {
+              "metric": "cash",
+              "value": 54752,
+              "taxonomy": "us-gaap",
+              "tag": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            },
+            "currentDebt": {
+              "metric": "currentDebt",
+              "value": 29736,
+              "taxonomy": "us-gaap",
+              "tag": "LongTermDebtCurrent",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            },
+            "longTermDebt": {
+              "metric": "longTermDebt",
+              "value": 17727,
+              "taxonomy": "us-gaap",
+              "tag": "LongTermDebtNoncurrent",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-04-30",
+              "form": "20-F",
+              "accession": "0001213900-26-050040",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060016/000121390026050040/0001213900-26-050040.txt"
+            }
+          },
+          "grossMarginPct": 49.85938292411801,
+          "operatingMarginPct": 39.97977730605503,
+          "metrics": {
+            "revenue": {
+              "current": 6206178,
+              "priorYear": 2537743,
+              "change": 3668435,
+              "percentChange": 144.5550238932784,
+              "unit": "USD"
+            },
+            "grossProfit": {
+              "current": 1888677,
+              "priorYear": 1265303,
+              "change": 623374,
+              "percentChange": 49.266776416399864,
+              "unit": "USD"
+            },
+            "operatingIncome": {
+              "current": 784029,
+              "priorYear": 1014584,
+              "change": -230555,
+              "percentChange": -22.72409184453924,
+              "unit": "USD"
+            },
+            "netIncome": {
+              "current": 609382,
+              "priorYear": 779278,
+              "change": -169896,
+              "percentChange": -21.80171902709944,
+              "unit": "USD"
+            },
+            "cash": {
+              "current": 15824906,
+              "priorYear": 54752,
+              "change": 15770154,
+              "percentChange": 28802.882086499125,
+              "unit": "USD"
+            },
+            "currentDebt": {
+              "current": 18498,
+              "priorYear": 29736,
+              "change": -11238,
+              "percentChange": -37.79257465698144,
+              "unit": "USD"
+            },
+            "grossMarginPct": {
+              "current": 30.432208035283555,
+              "priorYear": 49.85938292411801,
+              "changePercentagePoints": -19.427174888834454,
+              "unit": "percentage points"
+            },
+            "operatingMarginPct": {
+              "current": 12.63304081835874,
+              "priorYear": 39.97977730605503,
+              "changePercentagePoints": -27.346736487696287,
+              "unit": "percentage points"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
+    {
+      "cik": "0001997403",
+      "company": "ZenaTech, Inc.",
+      "mappedCompany": "ZenaTech, Inc.",
+      "ticker": "ZENA",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "6-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001376474-26-000740",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1997403/0001376474-26-000740.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "New AI operating-disclosure wording versus prior same-form filing (3 distinct phrases)",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 2,
+      "currentAiMentions": 3,
+      "evidence": [
+        {
+          "term": "Artificial Intelligence",
+          "text": "act, with approximately C$700,000 in anticipated follow-on work Toronto, Ontario, November 17, 2026 — ZenaTech, Inc. (Nasdaq: ZENA) (FSE: 49Q) (BMV: ZENA) (“ZenaTech”), a technology solution provider specializing in AI (Artificial Intelligence) drone, Drone as a Service (DaaS), enterprise SaaS, and Quantum Computing solutions, announces that its Drone as a S",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": [
+            "customer or contract wording"
+          ]
+        },
+        {
+          "term": "AI-powered",
+          "text": "c growth. This backlog represents an important measure of customer commitments and provides greater visibility into future revenue as the Company expands its global operations, integrates acquired businesses, implements AI-powered drone technology and capitalizes on new commercial opportunities through targeted business development initiatives. “Surpassing C",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.2",
+          "reviewCues": [
+            "financial-results wording",
+            "customer or contract wording"
+          ]
+        },
+        {
+          "term": "Artificial Intelligence",
+          "text": "e expanding global reach of the DaaS network Toronto, Ontario, (November 24, 2026) — ZenaTech, Inc. (Nasdaq: ZENA) (FSE: 49Q) (BMV: ZENA) (“ZenaTech” or the “Company”), a technology solution provider specializing in AI (Artificial Intelligence) drone, Drone as a Service (DaaS), and enterprise SaaS solutions, announces a summary of recent commercial milestone",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.3",
+          "reviewCues": [
+            "financial-results wording",
+            "customer or contract wording"
+          ]
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2024-01-01",
+        "periodEnd": "2024-12-31",
+        "durationDays": 366,
+        "unit": "CAD",
+        "taxonomy": "us-gaap",
+        "grossMarginPct": null,
+        "operatingMarginPct": -153.50572034599628,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 1963605,
+            "taxonomy": "us-gaap",
+            "tag": "Revenues",
+            "unit": "CAD",
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "filed": "2026-02-27",
+            "form": "20-F/A",
+            "accession": "0001376474-26-000218",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000218/0001376474-26-000218.txt"
+          },
+          "grossProfit": null,
+          "operatingIncome": {
+            "metric": "operatingIncome",
+            "value": -3014246,
+            "taxonomy": "us-gaap",
+            "tag": "OperatingIncomeLoss",
+            "unit": "CAD",
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "filed": "2026-05-04",
+            "form": "20-F/A",
+            "accession": "0001376474-26-000330",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000330/0001376474-26-000330.txt"
+          },
+          "netIncome": {
+            "metric": "netIncome",
+            "value": -4481751,
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss",
+            "unit": "CAD",
+            "periodStart": "2024-01-01",
+            "periodEnd": "2024-12-31",
+            "filed": "2026-05-04",
+            "form": "20-F/A",
+            "accession": "0001376474-26-000330",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000330/0001376474-26-000330.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 3754075,
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "unit": "CAD",
+            "periodStart": "",
+            "periodEnd": "2024-12-31",
+            "filed": "2026-05-04",
+            "form": "20-F/A",
+            "accession": "0001376474-26-000330",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000330/0001376474-26-000330.txt"
+          },
+          "currentDebt": null,
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2023-01-01",
+          "periodEnd": "2023-12-31",
+          "durationDays": 365,
+          "unit": "CAD",
+          "taxonomy": "us-gaap",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 1827740,
+              "taxonomy": "us-gaap",
+              "tag": "Revenues",
+              "unit": "CAD",
+              "periodStart": "2023-01-01",
+              "periodEnd": "2023-12-31",
+              "filed": "2026-02-27",
+              "form": "20-F/A",
+              "accession": "0001376474-26-000218",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000218/0001376474-26-000218.txt"
+            },
+            "grossProfit": null,
+            "operatingIncome": {
+              "metric": "operatingIncome",
+              "value": -234068,
+              "taxonomy": "us-gaap",
+              "tag": "OperatingIncomeLoss",
+              "unit": "CAD",
+              "periodStart": "2023-01-01",
+              "periodEnd": "2023-12-31",
+              "filed": "2026-02-27",
+              "form": "20-F/A",
+              "accession": "0001376474-26-000218",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000218/0001376474-26-000218.txt"
+            },
+            "netIncome": {
+              "metric": "netIncome",
+              "value": -241504,
+              "taxonomy": "us-gaap",
+              "tag": "NetIncomeLoss",
+              "unit": "CAD",
+              "periodStart": "2023-01-01",
+              "periodEnd": "2023-12-31",
+              "filed": "2026-02-27",
+              "form": "20-F/A",
+              "accession": "0001376474-26-000218",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000218/0001376474-26-000218.txt"
+            },
+            "cash": {
+              "metric": "cash",
+              "value": 1184,
+              "taxonomy": "us-gaap",
+              "tag": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "CAD",
+              "periodStart": "",
+              "periodEnd": "2023-12-31",
+              "filed": "2026-02-27",
+              "form": "20-F/A",
+              "accession": "0001376474-26-000218",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000218/0001376474-26-000218.txt"
+            },
+            "currentDebt": null,
+            "longTermDebt": null
+          },
+          "grossMarginPct": null,
+          "operatingMarginPct": -12.80641666757854,
+          "metrics": {
+            "revenue": {
+              "current": 1963605,
+              "priorYear": 1827740,
+              "change": 135865,
+              "percentChange": 7.433497105715254,
+              "unit": "CAD"
+            },
+            "operatingIncome": {
+              "current": -3014246,
+              "priorYear": -234068,
+              "change": -2780178,
+              "percentChange": -1187.7650939043353,
+              "unit": "CAD"
+            },
+            "netIncome": {
+              "current": -4481751,
+              "priorYear": -241504,
+              "change": -4240247,
+              "percentChange": -1755.7667781900093,
+              "unit": "CAD"
+            },
+            "cash": {
+              "current": 3754075,
+              "priorYear": 1184,
+              "change": 3752891,
+              "percentChange": 316967.14527027024,
+              "unit": "CAD"
+            },
+            "operatingMarginPct": {
+              "current": -153.50572034599628,
+              "priorYear": -12.80641666757854,
+              "changePercentagePoints": -140.69930367841775,
+              "unit": "percentage points"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
+    {
+      "cik": "0001527762",
+      "company": "Chaince Digital Holdings Inc.",
+      "mappedCompany": "Chaince Digital Holdings Inc.",
+      "ticker": "CD",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "8-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001493152-26-054333",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1527762/0001493152-26-054333.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "New AI operating-disclosure wording versus prior same-form filing (2 distinct phrases)",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 4,
+      "currentAiMentions": 2,
+      "evidence": [
+        {
+          "term": "AI data centers",
+          "text": "portion to its ownership, as the project requires. ● First announced project, with plans for more sites. Big Lake is Chaince Compute&rsquo;s first announced project. Chaince Compute plans to focus on small and mid-sized AI data centers in the United States and intends to use modular construction and diversified power sources, targeting shorter development ti",
+          "evidenceClass": "planned-operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": [
+            "asset, capacity, or deployment wording",
+            "forward-looking wording"
+          ]
+        },
+        {
+          "term": "AI data center",
+          "text": "on-chain innovation, and regulated brokerage services. Its wholly owned subsidiary, Chaince Compute Inc., intends to use an integrated, modular construction approach and plans to focus on developing small and mid-sized AI data center projects in the United States. For more information, please visit www.chaincedigital.com. Forward-Looking Statements This pres",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": [
+            "asset, capacity, or deployment wording",
+            "forward-looking wording"
+          ]
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2026-07-01",
+        "periodEnd": "2026-09-30",
+        "durationDays": 92,
+        "unit": "USD",
+        "taxonomy": "us-gaap",
+        "grossMarginPct": 76.7282807775235,
+        "operatingMarginPct": -13.430904648823855,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 1811598,
+            "taxonomy": "us-gaap",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001493152-26-051646",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+          },
+          "grossProfit": {
+            "metric": "grossProfit",
+            "value": 1390008,
+            "taxonomy": "us-gaap",
+            "tag": "GrossProfit",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001493152-26-051646",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+          },
+          "operatingIncome": {
+            "metric": "operatingIncome",
+            "value": -243314,
+            "taxonomy": "us-gaap",
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001493152-26-051646",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+          },
+          "netIncome": {
+            "metric": "netIncome",
+            "value": 229490,
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001493152-26-051646",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 33672654,
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001493152-26-051646",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+          },
+          "currentDebt": null,
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "durationDays": 92,
+          "unit": "USD",
+          "taxonomy": "us-gaap",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 943662,
+              "taxonomy": "us-gaap",
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001493152-26-051646",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+            },
+            "grossProfit": {
+              "metric": "grossProfit",
+              "value": 758377,
+              "taxonomy": "us-gaap",
+              "tag": "GrossProfit",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001493152-26-051646",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+            },
+            "operatingIncome": {
+              "metric": "operatingIncome",
+              "value": -431060,
+              "taxonomy": "us-gaap",
+              "tag": "OperatingIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001493152-26-051646",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+            },
+            "netIncome": {
+              "metric": "netIncome",
+              "value": -2546918,
+              "taxonomy": "us-gaap",
+              "tag": "NetIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001493152-26-051646",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646.txt"
+            },
+            "cash": null,
+            "currentDebt": null,
+            "longTermDebt": null
+          },
+          "grossMarginPct": 80.3653214816322,
+          "operatingMarginPct": -45.679491173746534,
+          "metrics": {
+            "revenue": {
+              "current": 1811598,
+              "priorYear": 943662,
+              "change": 867936,
+              "percentChange": 91.97530471715508,
+              "unit": "USD"
+            },
+            "grossProfit": {
+              "current": 1390008,
+              "priorYear": 758377,
+              "change": 631631,
+              "percentChange": 83.287204121433,
+              "unit": "USD"
+            },
+            "operatingIncome": {
+              "current": -243314,
+              "priorYear": -431060,
+              "change": 187746,
+              "percentChange": 43.554493573980416,
+              "unit": "USD"
+            },
+            "netIncome": {
+              "current": 229490,
+              "priorYear": -2546918,
+              "change": 2776408,
+              "percentChange": 109.0104981785829,
+              "unit": "USD"
+            },
+            "grossMarginPct": {
+              "current": 76.7282807775235,
+              "priorYear": 80.3653214816322,
+              "changePercentagePoints": -3.637040704108699,
+              "unit": "percentage points"
+            },
+            "operatingMarginPct": {
+              "current": -13.430904648823855,
+              "priorYear": -45.679491173746534,
+              "changePercentagePoints": 32.24858652492268,
+              "unit": "percentage points"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
+    {
+      "cik": "0001094324",
+      "company": "SIFY TECHNOLOGIES LTD",
+      "mappedCompany": "SIFY TECHNOLOGIES LTD",
+      "ticker": "SIFY",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "6-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001554855-26-002433",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1094324/0001554855-26-002433.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "New AI operating-disclosure wording versus prior same-form filing (1 distinct phrase)",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 2,
+      "currentAiMentions": 1,
+      "evidence": [
+        {
+          "term": "artificial intelligence",
+          "text": "gital economy. Through our investments in data centre capacity, power infrastructure and operational capabilities, we seek to enable hyperscalers, neocloud operators and enterprises to deploy and scale their digital and artificial intelligence workloads. In doing so, we remain committed to creating sustainable, long-term value for all our stakeholders, inclu",
+          "evidenceClass": "planned-operating-disclosure",
+          "documentType": "6-K",
+          "reviewCues": [
+            "asset, capacity, or deployment wording",
+            "forward-looking wording"
+          ]
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2024-04-01",
+        "periodEnd": "2025-03-31",
+        "durationDays": 365,
+        "unit": "USD",
+        "taxonomy": "ifrs-full",
+        "grossMarginPct": 37.52784012153098,
+        "operatingMarginPct": null,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 466054000,
+            "taxonomy": "ifrs-full",
+            "tag": "Revenue",
+            "unit": "USD",
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "filed": "2025-06-09",
+            "form": "20-F",
+            "accession": "0001575872-25-000398",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000398/0001575872-25-000398.txt"
+          },
+          "grossProfit": {
+            "metric": "grossProfit",
+            "value": 174900000,
+            "taxonomy": "ifrs-full",
+            "tag": "GrossProfit",
+            "unit": "USD",
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "filed": "2025-06-09",
+            "form": "20-F",
+            "accession": "0001575872-25-000398",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000398/0001575872-25-000398.txt"
+          },
+          "operatingIncome": null,
+          "netIncome": {
+            "metric": "netIncome",
+            "value": -9171000,
+            "taxonomy": "ifrs-full",
+            "tag": "ProfitLoss",
+            "unit": "USD",
+            "periodStart": "2024-04-01",
+            "periodEnd": "2025-03-31",
+            "filed": "2025-06-09",
+            "form": "20-F",
+            "accession": "0001575872-25-000398",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000398/0001575872-25-000398.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 58391000,
+            "taxonomy": "ifrs-full",
+            "tag": "CashAndCashEquivalents",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2025-03-31",
+            "filed": "2025-06-09",
+            "form": "20-F",
+            "accession": "0001575872-25-000398",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000398/0001575872-25-000398.txt"
+          },
+          "currentDebt": null,
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2023-04-01",
+          "periodEnd": "2024-03-31",
+          "durationDays": 366,
+          "unit": "USD",
+          "taxonomy": "ifrs-full",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 427399000,
+              "taxonomy": "ifrs-full",
+              "tag": "Revenue",
+              "unit": "USD",
+              "periodStart": "2023-04-01",
+              "periodEnd": "2024-03-31",
+              "filed": "2025-01-13",
+              "form": "20-F/A",
+              "accession": "0001575872-25-000052",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000052/0001575872-25-000052.txt"
+            },
+            "grossProfit": null,
+            "operatingIncome": null,
+            "netIncome": {
+              "metric": "netIncome",
+              "value": 2027000,
+              "taxonomy": "ifrs-full",
+              "tag": "ProfitLoss",
+              "unit": "USD",
+              "periodStart": "2023-04-01",
+              "periodEnd": "2024-03-31",
+              "filed": "2025-01-13",
+              "form": "20-F/A",
+              "accession": "0001575872-25-000052",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000052/0001575872-25-000052.txt"
+            },
+            "cash": {
+              "metric": "cash",
+              "value": 49242000,
+              "taxonomy": "ifrs-full",
+              "tag": "CashAndCashEquivalents",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2024-03-31",
+              "filed": "2025-01-13",
+              "form": "20-F/A",
+              "accession": "0001575872-25-000052",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000052/0001575872-25-000052.txt"
+            },
+            "currentDebt": null,
+            "longTermDebt": null
+          },
+          "grossMarginPct": null,
+          "operatingMarginPct": null,
+          "metrics": {
+            "revenue": {
+              "current": 466054000,
+              "priorYear": 427399000,
+              "change": 38655000,
+              "percentChange": 9.044242031450706,
+              "unit": "USD"
+            },
+            "netIncome": {
+              "current": -9171000,
+              "priorYear": 2027000,
+              "change": -11198000,
+              "percentChange": -552.4420325604342,
+              "unit": "USD"
+            },
+            "cash": {
+              "current": 58391000,
+              "priorYear": 49242000,
+              "change": 9149000,
+              "percentChange": 18.5796677632915,
+              "unit": "USD"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
+    {
+      "cik": "0001861974",
+      "company": "ECARX Holdings Inc.",
+      "mappedCompany": "ECARX Holdings Inc.",
+      "ticker": "ECX, ECXWW",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "6-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001628280-26-076031",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1861974/0001628280-26-076031.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "AI operating disclosure first detected versus prior same-form filing",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 0,
+      "currentAiMentions": 1,
+      "evidence": [
+        {
+          "term": "AI-powered",
+          "text": "thorization reflects our strong conviction that ECARX’s long-term value is not fully reflected in the current share price. We have built a differentiated technology platform spanning hardware, software, and increasingly AI-powered solutions, supported by strong customer relationships and a growing global footprint. This program demonstrates our confidence in",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": [
+            "customer or contract wording"
+          ]
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2025-01-01",
+        "periodEnd": "2025-12-31",
+        "durationDays": 365,
+        "unit": "USD",
+        "taxonomy": "us-gaap",
+        "grossMarginPct": 19.019930224164895,
+        "operatingMarginPct": -6.460161961083107,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 847858000,
+            "taxonomy": "us-gaap",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-03-30",
+            "form": "20-F",
+            "accession": "0001628280-26-021865",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+          },
+          "grossProfit": {
+            "metric": "grossProfit",
+            "value": 161262000,
+            "taxonomy": "us-gaap",
+            "tag": "GrossProfit",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-03-30",
+            "form": "20-F",
+            "accession": "0001628280-26-021865",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+          },
+          "operatingIncome": {
+            "metric": "operatingIncome",
+            "value": -54773000,
+            "taxonomy": "us-gaap",
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-03-30",
+            "form": "20-F",
+            "accession": "0001628280-26-021865",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+          },
+          "netIncome": {
+            "metric": "netIncome",
+            "value": -66043000,
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2025-01-01",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-03-30",
+            "form": "20-F",
+            "accession": "0001628280-26-021865",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 87118000,
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-03-30",
+            "form": "20-F",
+            "accession": "0001628280-26-021865",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+          },
+          "currentDebt": {
+            "metric": "currentDebt",
+            "value": 310659000,
+            "taxonomy": "us-gaap",
+            "tag": "ShortTermBorrowings",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2025-12-31",
+            "filed": "2026-03-30",
+            "form": "20-F",
+            "accession": "0001628280-26-021865",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+          },
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2024-01-01",
+          "periodEnd": "2024-12-31",
+          "durationDays": 366,
+          "unit": "USD",
+          "taxonomy": "us-gaap",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 771530000,
+              "taxonomy": "us-gaap",
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-03-30",
+              "form": "20-F",
+              "accession": "0001628280-26-021865",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+            },
+            "grossProfit": {
+              "metric": "grossProfit",
+              "value": 160099000,
+              "taxonomy": "us-gaap",
+              "tag": "GrossProfit",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-03-30",
+              "form": "20-F",
+              "accession": "0001628280-26-021865",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+            },
+            "operatingIncome": {
+              "metric": "operatingIncome",
+              "value": -122896000,
+              "taxonomy": "us-gaap",
+              "tag": "OperatingIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-03-30",
+              "form": "20-F",
+              "accession": "0001628280-26-021865",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+            },
+            "netIncome": {
+              "metric": "netIncome",
+              "value": -129765000,
+              "taxonomy": "us-gaap",
+              "tag": "NetIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2024-01-01",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-03-30",
+              "form": "20-F",
+              "accession": "0001628280-26-021865",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+            },
+            "cash": {
+              "metric": "cash",
+              "value": 44250000,
+              "taxonomy": "us-gaap",
+              "tag": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-03-30",
+              "form": "20-F",
+              "accession": "0001628280-26-021865",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+            },
+            "currentDebt": {
+              "metric": "currentDebt",
+              "value": 185243000,
+              "taxonomy": "us-gaap",
+              "tag": "ShortTermBorrowings",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2024-12-31",
+              "filed": "2026-03-30",
+              "form": "20-F",
+              "accession": "0001628280-26-021865",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026021865/0001628280-26-021865.txt"
+            },
+            "longTermDebt": null
+          },
+          "grossMarginPct": 20.750845722136535,
+          "operatingMarginPct": -15.92886861171957,
+          "metrics": {
+            "revenue": {
+              "current": 847858000,
+              "priorYear": 771530000,
+              "change": 76328000,
+              "percentChange": 9.893069614921002,
+              "unit": "USD"
+            },
+            "grossProfit": {
+              "current": 161262000,
+              "priorYear": 160099000,
+              "change": 1163000,
+              "percentChange": 0.726425524206897,
+              "unit": "USD"
+            },
+            "operatingIncome": {
+              "current": -54773000,
+              "priorYear": -122896000,
+              "change": 68123000,
+              "percentChange": 55.43142168988413,
+              "unit": "USD"
+            },
+            "netIncome": {
+              "current": -66043000,
+              "priorYear": -129765000,
+              "change": 63722000,
+              "percentChange": 49.105691056910565,
+              "unit": "USD"
+            },
+            "cash": {
+              "current": 87118000,
+              "priorYear": 44250000,
+              "change": 42868000,
+              "percentChange": 96.87683615819209,
+              "unit": "USD"
+            },
+            "currentDebt": {
+              "current": 310659000,
+              "priorYear": 185243000,
+              "change": 125416000,
+              "percentChange": 67.70350296637389,
+              "unit": "USD"
+            },
+            "grossMarginPct": {
+              "current": 19.019930224164895,
+              "priorYear": 20.750845722136535,
+              "changePercentagePoints": -1.7309154979716403,
+              "unit": "percentage points"
+            },
+            "operatingMarginPct": {
+              "current": -6.460161961083107,
+              "priorYear": -15.92886861171957,
+              "changePercentagePoints": 9.468706650636463,
+              "unit": "percentage points"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
+    {
+      "cik": "0001554818",
+      "company": "AUDDIA INC.",
+      "mappedCompany": "AUDDIA INC.",
+      "ticker": "AUUD",
+      "exchange": "Nasdaq",
+      "issuerCoverage": "Matched to the current SEC ticker and exchange association file.",
+      "form": "8-K",
+      "filingDate": "2026-11-27",
+      "accession": "0001683168-26-009161",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1554818/0001683168-26-009161.txt",
+      "leadType": "ai-language-change",
+      "reviewStatus": "full SEC filing screened; human review required",
+      "label": "AI operating disclosure first detected versus prior same-form filing",
+      "legalNameChange": null,
+      "nameChangeTextCorroborated": false,
+      "priorSameFormAiMentions": 0,
+      "currentAiMentions": 1,
+      "evidence": [
+        {
+          "term": "AI-native",
+          "text": "s net cash at closing for purposes of satisfying this closing condition. Voyex, LLC (&ldquo;Voyex&rdquo;) is a single member limited liability company (LLC) organized under the laws of the state of Colorado. Voyex is an AI-native digital travel agency that is leveraging agentic AI, an integrated fintech platform, and private aviation resources to optimize th",
+          "evidenceClass": "operating-disclosure",
+          "documentType": "EX-99.1",
+          "reviewCues": []
+        }
+      ],
+      "operatingBridge": {
+        "asOfDate": "2026-11-27",
+        "periodStart": "2026-07-01",
+        "periodEnd": "2026-09-30",
+        "durationDays": 92,
+        "unit": "USD",
+        "taxonomy": "us-gaap",
+        "grossMarginPct": null,
+        "operatingMarginPct": -14889.158267502044,
+        "facts": {
+          "revenue": {
+            "metric": "revenue",
+            "value": 14684,
+            "taxonomy": "us-gaap",
+            "tag": "Revenues",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001683168-26-008700",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+          },
+          "grossProfit": null,
+          "operatingIncome": {
+            "metric": "operatingIncome",
+            "value": -2186324,
+            "taxonomy": "us-gaap",
+            "tag": "OperatingIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001683168-26-008700",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+          },
+          "netIncome": {
+            "metric": "netIncome",
+            "value": -2113257,
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss",
+            "unit": "USD",
+            "periodStart": "2026-07-01",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001683168-26-008700",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+          },
+          "cash": {
+            "metric": "cash",
+            "value": 6024316,
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "unit": "USD",
+            "periodStart": "",
+            "periodEnd": "2026-09-30",
+            "filed": "2026-11-13",
+            "form": "10-Q",
+            "accession": "0001683168-26-008700",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+          },
+          "currentDebt": null,
+          "longTermDebt": null
+        },
+        "priorYearComparison": {
+          "periodStart": "2025-07-01",
+          "periodEnd": "2025-09-30",
+          "durationDays": 92,
+          "unit": "USD",
+          "taxonomy": "us-gaap",
+          "facts": {
+            "revenue": {
+              "metric": "revenue",
+              "value": 0,
+              "taxonomy": "us-gaap",
+              "tag": "Revenues",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001683168-26-008700",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+            },
+            "grossProfit": null,
+            "operatingIncome": {
+              "metric": "operatingIncome",
+              "value": -2379958,
+              "taxonomy": "us-gaap",
+              "tag": "OperatingIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001683168-26-008700",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+            },
+            "netIncome": {
+              "metric": "netIncome",
+              "value": -2381151,
+              "taxonomy": "us-gaap",
+              "tag": "NetIncomeLoss",
+              "unit": "USD",
+              "periodStart": "2025-07-01",
+              "periodEnd": "2025-09-30",
+              "filed": "2026-11-13",
+              "form": "10-Q",
+              "accession": "0001683168-26-008700",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008700/0001683168-26-008700.txt"
+            },
+            "cash": {
+              "metric": "cash",
+              "value": 2727166,
+              "taxonomy": "us-gaap",
+              "tag": "CashAndCashEquivalentsAtCarryingValue",
+              "unit": "USD",
+              "periodStart": "",
+              "periodEnd": "2025-09-30",
+              "filed": "2025-11-06",
+              "form": "10-Q",
+              "accession": "0001683168-25-008031",
+              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1554818/000168316825008031/0001683168-25-008031.txt"
+            },
+            "currentDebt": null,
+            "longTermDebt": null
+          },
+          "grossMarginPct": null,
+          "operatingMarginPct": null,
+          "metrics": {
+            "revenue": {
+              "current": 14684,
+              "priorYear": 0,
+              "change": 14684,
+              "percentChange": null,
+              "unit": "USD"
+            },
+            "operatingIncome": {
+              "current": -2186324,
+              "priorYear": -2379958,
+              "change": 193634,
+              "percentChange": 8.136025929869351,
+              "unit": "USD"
+            },
+            "netIncome": {
+              "current": -2113257,
+              "priorYear": -2381151,
+              "change": 267894,
+              "percentChange": 11.250609474157667,
+              "unit": "USD"
+            },
+            "cash": {
+              "current": 6024316,
+              "priorYear": 2727166,
+              "change": 3297150,
+              "percentChange": 120.90023122904876,
+              "unit": "USD"
+            }
+          }
+        }
+      },
+      "operatingBridgeStatus": "Available",
+      "fullFilingReviewedAt": "2026-12-03T17:18:03.701Z",
+      "fullFilingClassifierVersion": "2026-10-18.3",
+      "reviewedByHuman": false
+    },
     {
       "cik": "0002113060",
       "company": "IQM Quantum Computers Oyj",
@@ -76948,6 +78433,256 @@
     "0001493152-26-054295",
     "0001493152-26-054296",
     "0001493152-26-054300",
-    "0001493152-26-054311"
+    "0001493152-26-054311",
+    "0000709283-26-000008",
+    "0000815097-26-000117",
+    "0000907471-26-000063",
+    "0000913760-26-000049",
+    "0000950103-26-018390",
+    "0000950103-26-018410",
+    "0000950157-26-001295",
+    "0001040130-26-000079",
+    "0001062993-26-006299",
+    "0001062993-26-006301",
+    "0001062993-26-006309",
+    "0001062993-26-006311",
+    "0001096906-26-001910",
+    "0001096906-26-001913",
+    "0001104659-26-132187",
+    "0001104659-26-132231",
+    "0001104659-26-132237",
+    "0001104659-26-132240",
+    "0001104659-26-132257",
+    "0001104659-26-132321",
+    "0001104659-26-132328",
+    "0001104659-26-132332",
+    "0001104659-26-132343",
+    "0001104659-26-132360",
+    "0001104659-26-132477",
+    "0001104659-26-132481",
+    "0001104659-26-132487",
+    "0001104659-26-132488",
+    "0001104659-26-132489",
+    "0001104659-26-132508",
+    "0001104659-26-132510",
+    "0001104659-26-132515",
+    "0001104659-26-132522",
+    "0001104659-26-132525",
+    "0001140361-26-045877",
+    "0001140361-26-045892",
+    "0001140361-26-045898",
+    "0001144879-26-000069",
+    "0001171843-26-007735",
+    "0001171843-26-007736",
+    "0001171843-26-007737",
+    "0001171843-26-007742",
+    "0001173382-26-000052",
+    "0001178913-26-005387",
+    "0001178913-26-005388",
+    "0001178913-26-005400",
+    "0001185185-26-005640",
+    "0001185185-26-005654",
+    "0001193125-26-478899",
+    "0001193125-26-479067",
+    "0001193125-26-479072",
+    "0001193125-26-479073",
+    "0001193125-26-479074",
+    "0001193125-26-479077",
+    "0001193125-26-479078",
+    "0001193125-26-479085",
+    "0001193125-26-479092",
+    "0001193125-26-479101",
+    "0001193125-26-479145",
+    "0001193125-26-479191",
+    "0001193125-26-479217",
+    "0001193125-26-479475",
+    "0001193125-26-479479",
+    "0001193125-26-479493",
+    "0001193125-26-479597",
+    "0001193125-26-479783",
+    "0001193125-26-479830",
+    "0001193125-26-479975",
+    "0001193125-26-480235",
+    "0001193125-26-480244",
+    "0001193125-26-480254",
+    "0001193125-26-480257",
+    "0001193125-26-480258",
+    "0001193125-26-480288",
+    "0001193125-26-480334",
+    "0001205613-26-000087",
+    "0001205613-26-000088",
+    "0001213900-26-124273",
+    "0001213900-26-124278",
+    "0001213900-26-124280",
+    "0001213900-26-124283",
+    "0001213900-26-124286",
+    "0001213900-26-124291",
+    "0001213900-26-124296",
+    "0001213900-26-124306",
+    "0001213900-26-124314",
+    "0001213900-26-124325",
+    "0001213900-26-124331",
+    "0001213900-26-124334",
+    "0001213900-26-124387",
+    "0001213900-26-124439",
+    "0001213900-26-124440",
+    "0001213900-26-124459",
+    "0001213900-26-124552",
+    "0001213900-26-124553",
+    "0001213900-26-124558",
+    "0001213900-26-124559",
+    "0001213900-26-124560",
+    "0001213900-26-124561",
+    "0001213900-26-124563",
+    "0001213900-26-124570",
+    "0001213900-26-124571",
+    "0001213900-26-124573",
+    "0001213900-26-124574",
+    "0001213900-26-124575",
+    "0001213900-26-124576",
+    "0001213900-26-124577",
+    "0001213900-26-124585",
+    "0001213900-26-124588",
+    "0001213900-26-124589",
+    "0001213900-26-124592",
+    "0001213900-26-124611",
+    "0001213900-26-124612",
+    "0001279569-26-001098",
+    "0001279569-26-001099",
+    "0001292814-26-005407",
+    "0001292814-26-005408",
+    "0001292814-26-005410",
+    "0001292814-26-005412",
+    "0001317861-26-000060",
+    "0001325814-26-000187",
+    "0001325878-26-000243",
+    "0001326771-26-000193",
+    "0001330399-26-000167",
+    "0001331451-26-000225",
+    "0001331463-26-000228",
+    "0001331465-26-000216",
+    "0001376474-26-000740",
+    "0001437749-26-038325",
+    "0001437749-26-038341",
+    "0001437749-26-038345",
+    "0001437749-26-038346",
+    "0001437749-26-038347",
+    "0001437749-26-038355",
+    "0001437749-26-038383",
+    "0001437749-26-038392",
+    "0001477932-26-007325",
+    "0001477932-26-007329",
+    "0001493152-26-054325",
+    "0001493152-26-054328",
+    "0001493152-26-054332",
+    "0001493152-26-054333",
+    "0001493152-26-054334",
+    "0001493152-26-054406",
+    "0001493152-26-054438",
+    "0001493152-26-054440",
+    "0001493152-26-054441",
+    "0001493152-26-054443",
+    "0001493152-26-054448",
+    "0001493152-26-054450",
+    "0001493152-26-054461",
+    "0001493152-26-054465",
+    "0001493152-26-054485",
+    "0001493152-26-054492",
+    "0001493152-26-054494",
+    "0001493152-26-054495",
+    "0001493152-26-054497",
+    "0001493152-26-054501",
+    "0001493152-26-054507",
+    "0001493152-26-054508",
+    "0001493152-26-054513",
+    "0001493152-26-054517",
+    "0001493152-26-054520",
+    "0001493152-26-054524",
+    "0001539497-26-003114",
+    "0001554855-26-002433",
+    "0001561032-26-000077",
+    "0001564708-26-000270",
+    "0001590976-26-000081",
+    "0001605484-26-000104",
+    "0001628280-26-076031",
+    "0001628280-26-076033",
+    "0001628280-26-076034",
+    "0001628280-26-076086",
+    "0001628280-26-076087",
+    "0001648257-26-000085",
+    "0001650107-26-000153",
+    "0001654954-26-010144",
+    "0001654954-26-010146",
+    "0001654954-26-010148",
+    "0001654954-26-010150",
+    "0001654954-26-010152",
+    "0001654954-26-010159",
+    "0001654954-26-010161",
+    "0001654954-26-010163",
+    "0001654954-26-010172",
+    "0001654954-26-010179",
+    "0001663577-26-000368",
+    "0001683168-26-009148",
+    "0001683168-26-009153",
+    "0001683168-26-009155",
+    "0001683168-26-009159",
+    "0001683168-26-009161",
+    "0001713407-26-000115",
+    "0001731122-26-001493",
+    "0001731122-26-001499",
+    "0001784254-26-000056",
+    "0001788230-26-000098",
+    "0001829126-26-012916",
+    "0001913724-26-000041",
+    "0000063296-26-000154",
+    "0000104169-26-000174",
+    "0000773840-26-000146",
+    "0000789933-26-000191",
+    "0000832428-26-000045",
+    "0000919574-26-008294",
+    "0000933267-26-000088",
+    "0000947871-26-001067",
+    "0000950103-26-018432",
+    "0000950103-26-018482",
+    "0000950142-26-003169",
+    "0000950157-26-001298",
+    "0000950157-26-001300",
+    "0001062993-26-006313",
+    "0001062993-26-006317",
+    "0001062993-26-006320",
+    "0001062993-26-006322",
+    "0001062993-26-006333",
+    "0001062993-26-006335",
+    "0001079973-26-001576",
+    "0001104659-26-132551",
+    "0001104659-26-132555",
+    "0001104659-26-132563",
+    "0001104659-26-132573",
+    "0001104659-26-132603",
+    "0001104659-26-132604",
+    "0001104659-26-132605",
+    "0001104659-26-132606",
+    "0001104659-26-132610",
+    "0001104659-26-132612",
+    "0001104659-26-132613",
+    "0001104659-26-132615",
+    "0001104659-26-132622",
+    "0001104659-26-132631",
+    "0001104659-26-132633",
+    "0001104659-26-132638",
+    "0001104659-26-132642",
+    "0001104659-26-132651",
+    "0001104659-26-132682",
+    "0001104659-26-132722",
+    "0001104659-26-132736",
+    "0001104659-26-132738",
+    "0001104659-26-132741",
+    "0001104659-26-132752",
+    "0001104659-26-132770",
+    "0001104659-26-132771",
+    "0001104659-26-132772",
+    "0001104659-26-132773",
+    "0001104659-26-132774",
+    "0001104659-26-132775"
   ]
 }
