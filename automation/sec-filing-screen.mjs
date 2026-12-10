@@ -422,7 +422,7 @@ export function attachListedIssuer(rows, tickerRows) {
   });
 }
 
-export function parseMasterIndex(text) {
+function parseIndexRecords(text) {
   const rows = String(text ?? '').split(/\r?\n/);
   const header = rows.findIndex(line => /^CIK\|Company Name\|Form Type\|Date Filed\|File ?Name$/i.test(line.trim()));
   if (header < 0) throw new Error('SEC master index header was not found');
@@ -430,7 +430,7 @@ export function parseMasterIndex(text) {
     const parts = line.split('|');
     if (parts.length !== 5) return [];
     const [cik, company, form, rawFiled, filename] = parts.map(part => part.trim());
-    if (!ELIGIBLE_FORMS.has(form) || !filename.startsWith('edgar/data/')) return [];
+    if (!/^\d+$/.test(cik) || !company || !form || !filename.startsWith('edgar/data/')) return [];
     const filed = /^\d{8}$/.test(rawFiled)
       ? `${rawFiled.slice(0, 4)}-${rawFiled.slice(4, 6)}-${rawFiled.slice(6, 8)}`
       : rawFiled;
@@ -441,6 +441,10 @@ export function parseMasterIndex(text) {
     if (!accession) return [];
     return [{ cik: String(cik).replace(/^0+/, '').padStart(10, '0'), company, form, filed, filename, accession }];
   });
+}
+
+export function parseMasterIndex(text) {
+  return parseIndexRecords(text).filter(row => ELIGIBLE_FORMS.has(row.form));
 }
 
 function normalizeAccession(value) {
@@ -527,6 +531,54 @@ function filingUrl(filename) { return `${SEC}/Archives/${filename}`; }
 function dailyIndexUrl(day) {
   const d = new Date(`${day}T00:00:00Z`);
   return `${SEC}/Archives/edgar/daily-index/${d.getUTCFullYear()}/QTR${qtr(d)}/master.${day.replaceAll('-', '')}.idx`;
+}
+function fullIndexUrl(day) {
+  const d = new Date(`${day}T00:00:00Z`);
+  return `${SEC}/Archives/edgar/full-index/${d.getUTCFullYear()}/QTR${qtr(d)}/master.idx`;
+}
+
+async function loadIndexDay(day, request, quarterCache) {
+  const dailyUrl = dailyIndexUrl(day);
+  const response = await request(dailyUrl);
+  const dailyFailure = response.status === 200
+    ? 'daily index did not contain records for this date'
+    : `daily index HTTP ${response.status}`;
+  if (response.status === 200) {
+    // Reject a wrong/stale day or a header-only file instead of silently
+    // treating it as an empty day. Non-eligible forms still prove coverage.
+    const rows = parseIndexRecords(response.body).filter(row => row.filed === day);
+    if (rows.length) {
+      return {rows: rows.filter(row => ELIGIBLE_FORMS.has(row.form)), source: 'daily-master', sourceUrl: dailyUrl};
+    }
+  } else if (response.status !== 404 && response.status !== 403) {
+    // Do not switch routes on a rate-limit or explicit access restriction.
+    throw new Error(dailyFailure);
+  } else if (response.status === 403 && !/<Code>\s*(?:AccessDenied|NoSuchKey)\s*<\/Code>/i.test(response.body)) {
+    throw new Error(`${dailyFailure}; SEC access restriction`);
+  }
+  // The SEC's own quarterly master index bridges the daily files. Fetch it
+  // once per quarter per run and count a missing day only if records prove it.
+  const sourceUrl = fullIndexUrl(day);
+  if (!quarterCache.has(sourceUrl)) {
+    quarterCache.set(sourceUrl, (async () => {
+      const fallback = await request(sourceUrl);
+      if (fallback.status !== 200) throw new Error(`full index HTTP ${fallback.status}`);
+      const dates = new Map();
+      for (const row of parseIndexRecords(fallback.body)) {
+        if (!dates.has(row.filed)) dates.set(row.filed, []);
+        if (ELIGIBLE_FORMS.has(row.form)) dates.get(row.filed).push(row);
+      }
+      return dates;
+    })());
+  }
+  let dates;
+  try {
+    dates = await quarterCache.get(sourceUrl);
+  } catch (error) {
+    throw new Error(`${dailyFailure}; ${error.message}`);
+  }
+  if (!dates.has(day)) throw new Error(`${dailyFailure}; full index has no records for this date yet`);
+  return {rows: dates.get(day), source: 'quarterly-master', sourceUrl};
 }
 function fullSubmissionUrl(row) {
   const noHyphens = row.accession.replaceAll('-', '');
@@ -848,6 +900,7 @@ export async function scan(options) {
   const unavailableIndexDays = [];
   const indexCoverage = [];
   let readableIndexDays = 0;
+  const quarterCache = new Map();
   for (let offset = options.lookbackDays; offset >= 0; offset--) {
     const dayText = addCalendarDays(easternToday, -offset);
     const expectedSkip = expectedIndexSkipReason(dayText, easternToday);
@@ -856,15 +909,9 @@ export async function scan(options) {
       continue;
     }
     try {
-      const response = await secFetch(dailyIndexUrl(dayText), userAgent);
-      if (response.status !== 200 || /<Code>AccessDenied<\/Code>/i.test(response.body)) {
-        unavailableIndexDays.push(dayText);
-        indexCoverage.push({date: dayText, status: 'request-failed', httpStatus: response.status, reason: response.status === 404 ? 'No index returned for an expected SEC business day; coverage could not be confirmed.' : 'SEC did not return a readable index; coverage could not be confirmed.'});
-        continue;
-      }
-      const rows = parseMasterIndex(response.body);
+      const {rows, source, sourceUrl} = await loadIndexDay(dayText, url => secFetch(url, userAgent), quarterCache);
       readableIndexDays++;
-      indexCoverage.push({date: dayText, status: 'readable'});
+      indexCoverage.push({date: dayText, status: 'readable', source, sourceUrl});
       for (const row of rows) {
         filings.set(row.accession, row);
       }
@@ -873,9 +920,10 @@ export async function scan(options) {
       indexCoverage.push({date: dayText, status: 'request-failed', reason: String(error.message ?? error).slice(0, 240)});
     }
   }
-  if (!readableIndexDays) throw new Error('No SEC daily indexes were readable in the scan window; the existing feed was left unchanged.');
-  if (unavailableIndexDays.length) {
-    throw new Error(`SEC daily-index coverage is incomplete for ${unavailableIndexDays.join(', ')}; the existing feed was left unchanged.`);
+  if (unavailableIndexDays.length || !readableIndexDays) {
+    const failures = indexCoverage.filter(day => day.status === 'request-failed')
+      .map(day => `${day.date} (${day.reason})`).join('; ');
+    throw new Error(`SEC index coverage is incomplete: ${failures || 'no readable index dates'}; the existing feed was left unchanged.`);
   }
 
   const candidates = [];
@@ -1028,7 +1076,7 @@ export async function scan(options) {
   return {
     schemaVersion: 1,
     generatedAt: now.toISOString(),
-    coverage: 'Recent SEC reporting issuers with Forms 8-K, 10-K, 10-Q, 6-K, or 20-F found in complete SEC daily indexes. Current tickers and exchanges are attached where the SEC association file has a match; unmatched issuers remain identified by the daily-index company name and CIK. This excludes issuers that do not file with the SEC and non-SEC filing systems.',
+    coverage: 'Recent SEC reporting issuers with Forms 8-K, 10-K, 10-Q, 6-K, or 20-F found in complete SEC daily or quarterly master indexes. Current tickers and exchanges are attached where the SEC association file has a match; unmatched issuers remain identified by the daily-index company name and CIK. This excludes issuers that do not file with the SEC and non-SEC filing systems.',
     scanWindowStart: addCalendarDays(easternToday, -options.lookbackDays),
     scanWindowEnd: easternToday,
     lastSuccessfulScan: {
@@ -1039,7 +1087,7 @@ export async function scan(options) {
     unavailableIndexDays,
     indexCoverage: {timeZone: SEC_TIME_ZONE, checkedDays: indexCoverage},
     filingUniverse: {
-      source: 'SEC EDGAR daily master indexes, joined to the SEC company ticker and exchange association file by CIK where available',
+      source: 'SEC EDGAR daily master indexes or verified dates in SEC quarterly master indexes, joined to the SEC company ticker and exchange association file by CIK where available',
       eligibleFilingsInLookback: indexedFilings.length,
       eligibleIssuersInLookback: new Set(indexedFilings.map(row => row.cik)).size,
       issuersMatchedToTickerExchangeFile: new Set(indexedFilings.filter(row => mappedByCikForCoverage.has(row.cik)).map(row => row.cik)).size,
@@ -1052,7 +1100,7 @@ export async function scan(options) {
       perScanFilingCap: screeningLimit,
       unmatchedFilingsSelectedForScreen: sorted.filter(row => !row.ticker).length,
     },
-    sources: ['https://www.sec.gov/Archives/edgar/daily-index/', 'https://data.sec.gov/submissions/', TICKER_EXCHANGE_URL],
+    sources: ['https://www.sec.gov/Archives/edgar/daily-index/', 'https://www.sec.gov/Archives/edgar/full-index/', 'https://data.sec.gov/submissions/', TICKER_EXCHANGE_URL],
     leads,
     archivedLeads,
     checkedAccessions,
@@ -1102,9 +1150,40 @@ export function selfTest() {
   return true;
 }
 
+async function indexFallbackSelfTest() {
+  const header = 'CIK|Company Name|Form Type|Date Filed|Filename\n';
+  const original = '100|Example Corp|8-K|20261207|edgar/data/100/0000000100-26-000123.txt';
+  const other = '101|Other Corp|S-1|2026-12-08|edgar/data/101/0000000101-26-000124.txt';
+  const cache = new Map();
+  let fullCalls = 0;
+  const request = async url => {
+    if (url.includes('/full-index/')) {
+      fullCalls++;
+      return {status: 200, body: header + original + '\n' + other};
+    }
+    return url.endsWith('20261207.idx')
+      ? {status: 403, body: '<Error><Code>AccessDenied</Code></Error>'}
+      : {status: 404, body: ''};
+  };
+  const seven = await loadIndexDay('2026-12-07', request, cache);
+  const eight = await loadIndexDay('2026-12-08', request, cache);
+  if (seven.source !== 'quarterly-master' || seven.rows.length !== 1 || seven.rows[0].filed !== '2026-12-07' ||
+      eight.rows.length !== 0 || fullCalls !== 1) throw new Error('SEC quarterly fallback and date filtering self-test failed');
+  const daily = await loadIndexDay('2026-12-07', async () => ({status: 200, body: header + original}), new Map());
+  if (daily.source !== 'daily-master' || daily.rows.length !== 1) throw new Error('SEC daily index priority self-test failed');
+  let missing = false;
+  try { await loadIndexDay('2026-12-09', request, cache); }
+  catch (error) { missing = /no records for this date/.test(error.message); }
+  if (!missing) throw new Error('SEC missing-date guard self-test failed');
+  let denied = false;
+  try { await loadIndexDay('2026-12-09', async () => ({status: 403, body: 'Request rate threshold exceeded'}), new Map()); }
+  catch (error) { denied = /SEC access restriction/.test(error.message); }
+  if (!denied) throw new Error('SEC access-restriction guard self-test failed');
+}
+
 async function main() {
   const args = process.argv.slice(2);
-  if (args.includes('--self-test')) { selfTest(); console.log('SEC filing screen self-tests passed'); return; }
+  if (args.includes('--self-test')) { selfTest(); await indexFallbackSelfTest(); console.log('SEC filing screen self-tests passed'); return; }
   const value = key => { const i = args.indexOf(key); return i >= 0 ? args[i + 1] : null; };
   const lookbackDays = Number(value('--lookback-days') ?? process.env.SEC_LOOKBACK_DAYS ?? 7);
   if (!Number.isInteger(lookbackDays) || lookbackDays < 1 || lookbackDays > 30) throw new Error('lookback-days must be an integer from 1 to 30');
